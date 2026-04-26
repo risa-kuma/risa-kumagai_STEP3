@@ -1,0 +1,335 @@
+body {
+    background-color: #faf8f5;   /* 淡い背景色 */
+    color: #333;                 /* 文字色は黒〜グレー */
+    font-family: "Yu Gothic", sans-serif; /* 読みやすいフォント */
+    line-height: 1.8;            /* 行間を広めに */
+    margin: 0;
+    padding: 0;
+  }
+
+  h2 {
+    border-bottom: 2px solid #ccc; /* 下線で見出しを目立たせる */
+    padding-bottom: 5px;
+  }
+  
+  img {
+    border-radius: 10px; /* 角丸 */
+  }
+  
+  #contact input,
+#contact textarea {
+  width: 250px; /* 入力欄とボタンの幅をそろえる */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#contact input[type="submit"] {
+  background-color: #c8a27e;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#contact input[type="submit"]:hover {
+  background-color: #a67c52; /* hover時に少し濃くなる */
+}
+
+footer {
+    background-color: #6b4f4f; /* 濃い色で締める印象 */
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+
+  /* ヘッダー全体 */
+header {
+    background-color: #6b4f4f;   /* 濃いめの背景色 */
+    color: white;                /* 白文字 */
+    text-align: center;          /* 中央揃え */
+    padding: 20px 0;
+  }
+  
+  /* ナビゲーション（リンクの横並び） */
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin: 15px 0 0;
+  }
+  
+  /* ナビゲーションのリンク */
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  /* ホバー時に色が変わる */
+  nav a:hover {
+    color: #ffd9a0;   /* 少し明るい色に変化 */
+  }
+  
+  #menu img {
+    width: 200px;
+    height: auto;
+  }
+  
+  #menu li {
+    list-style: none;
+    background-color: #fff; /* カードの背景 */
+    border-radius: 10px; /* 角丸 */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* ふんわり影 */
+    width: 250px; /* カードの幅 */
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  #menu li:hover {
+    transform: translateY(-5px); /* hover時に少し浮く */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  #menu img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  #menu ul {
+    display: flex;              /* 横並びにする */
+    flex-direction: row;        /* 横方向に配置 */
+    justify-content: center;    /* 中央揃え */
+    gap: 20px;                  /* カードの間に余白 */
+    padding: 0;
+  }
+  
+  #menu li {
+    list-style: none;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    width: 250px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  #menu li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  #menu img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  #menu li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; /* ← 高さを均等にする */
+    height: 350px; /* ← カードの高さを固定して揃える */
+  }
+  
+  #menu img {
+    width: 200px;
+    height: 150px;   /* ← 高さを固定して揃える */
+    object-fit: cover; /* ← 画像を切り抜いて均一に見せる */
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  #about img {
+    display: block;
+    margin: 0 auto; /* ← これで中央寄せ */
+    border-radius: 10px;
+  }
+  
+  #about p {
+    text-align: center; /* ← 文章を中央揃え */
+  }
+  #contact form {
+    display: flex;
+    flex-direction: column; /* 縦並び */
+    align-items: center;    /* 中央寄せ */
+    gap: 20px;              /* 項目の間に余白 */
+  }
+  
+  #contact label {
+    margin-bottom: 2px; /* ← ラベルの下の余白を小さくする */
+  }
+
+  #contact input,
+  #contact textarea {
+    margin-top: 0; /* ← 入力欄の上の余白をゼロにする */
+  }
+  
+  #contact textarea {
+    height: 150px;   /* ← 好きな高さに調整できる */
+    width: 250px;    /* 入力欄と同じ幅に揃える */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  #contact {
+    padding-bottom: 40px; /* ← 送信ボタンとフッターの間に余白を作る */
+  }
+  
+  /* ラベルと入力欄の左端をそろえる */
+  #contact label,
+  #contact input,
+  #contact textarea {
+    width: 250px;        /* 同じ幅にする */
+    text-align: left;    /* 左揃え */
+  }
+  
+  /* フォーム全体は縦並び、gap は使わない */
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0; /* ← ここが最重要！ */
+  }
+  
+  /* 項目ごとの隙間はここで作る */
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px; /* ← 項目ごとの余白はここだけ */
+    width: 250px;
+  }
+  
+  /* 題名と空欄の隙間だけを詰める */
+  .form-group label {
+    margin-bottom: 2px; /* ← ラベルと入力欄の隙間はここだけで調整 */
+  }
+  
+  .form-group input,
+  .form-group textarea {
+    margin-top: 0;
+  }
+
+  #contact input[type="submit"] {
+    display: block;        /* ブロック化して中央寄せしやすくする */
+    margin: 0 auto;        /* ボタン自体を中央に配置 */
+    text-align: center;    /* ボタン内の文字を中央に */
+    width: 120px;          /* 好きな幅に調整 */
+    padding: 10px;
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+  }
+
+  section h2 {
+    text-align: center;      /* 見出しを中央に */
+    font-size: 28px;         /* 見出しの大きさを統一 */
+    margin-bottom: 20px;     /* 見出しと内容の隙間を統一 */
+    font-weight: bold;
+  }
+  
+  section {
+    padding: 40px 0;
+  }
+
+  #about img {
+    margin-top: 40px; /* ← ここを増減すると余白が調整できる */
+    display: block;
+    margin-left: auto;
+    margin-right: auto; /* 画像を中央にしたまま余白だけ追加 */
+  }
+  
+  section h2 {
+    position: relative;
+    display: inline-block; /* ← 文字の幅だけにするために必須 */
+    padding-bottom: 5px;   /* ← 文字と線の間の余白 */
+    margin-bottom: 20px;   /* ← 下のコンテンツとの余白 */
+  }
+  
+  section h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;           /* ← 文字幅に合わせる */
+    height: 2px;           /* ← 線の太さ */
+    background-color: #8b5a2b; /* ← カフェっぽいブラウン */
+  }
+  
+  section h2 {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  section h2 {
+    position: relative;
+    display: inline-block; /* ← 文字幅に合わせるために必要 */
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+  }
+  
+  /* h2 を中央にするのは親の section */
+  section {
+    text-align: center; /* ← これがないと中央に来ない */
+  }
+  
+  section h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;          /* ← 文字幅に合わせる */
+    height: 2px;
+    background-color: #8b5a2b;
+  }
+
+ /* フォーム全体の基準を中央にする */
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* ← これが最重要 */
+  }
+  
+  /* ラベルは左揃えのまま */
+  #contact label {
+    width: 250px;
+    text-align: left;
+    display: block;
+  }
+  
+  /* 入力欄とテキストエリアは中央に配置 */
+  #contact input,
+  #contact textarea {
+    width: 250px;
+    display: block;
+    margin: 0 auto; /* ← 中央に配置 */
+  box-sizing: border-box; /* 幅にpadding/borderを含めてボタンと一致させる */
+  }
+  
+  /* 送信ボタンも中央で同じ幅 */
+  #contact input[type="submit"] {
+    width: 250px;
+    padding: 10px 0; /* 左右のパディングを0にする */
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer; /* マウスを乗せた時に指のマークにする */
+    box-sizing: border-box; /* ← これを追加！ */
+}
+  
